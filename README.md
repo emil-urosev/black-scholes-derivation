@@ -9,7 +9,7 @@ A step-by-step derivation of the Black–Scholes PDE and call formula. It then s
 | I. Hedging and no-arbitrage | Delta hedge → Black–Scholes PDE |
 | II. The drift in the PDE | PDE coefficients → stock process under Q (Feynman–Kac) |
 | III. Girsanov's theorem | Weights, their normalization, law and independence of the increments |
-| IV. Proof of the pricing formula | Zero drift → discounted conditional expectation |
+| IV. The discounted price is a martingale under Q | PDE → no drift → martingale → pricing formula |
 | V. The pricing integral | S(T) as a function of y ~ N(0,1) → European call formula |
 | VI. Alternative route: the density of S(T) | Density of y → Jacobian → log-normal density of S(T) → the same call formula |
 | VII. Two pricing routes | Q-expectation = weighted P-expectation |
