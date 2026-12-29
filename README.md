@@ -15,5 +15,6 @@ A step-by-step derivation of the Black–Scholes PDE and call formula. It then s
 | VII. Two pricing routes | Q-expectation = weighted P-expectation |
 | VIII. The full picture | The whole derivation in nine steps, with the measure used in each |
 | Bonus: the heat equation | Short note: change of variables → heat equation → the same Q-expectation |
+| Conclusion | What we proved and the assumptions behind it |
 
 The notebook contains only text and formulas, so there is nothing to run. GitHub displays it directly.
